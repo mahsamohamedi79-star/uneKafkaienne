@@ -1,0 +1,78 @@
+/* Police et couleurs de base */
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #2b2b2b;
+  background-color: #faf9f6;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.7;
+}
+ 
+header {
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+ 
+header h1 {
+  font-size: 2em;
+  margin-bottom: 5px;
+}
+ 
+.tagline {
+  font-style: italic;
+  color: #777;
+  margin: 0;
+}
+ 
+nav {
+  text-align: center;
+  margin-bottom: 40px;
+}
+ 
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #444;
+  font-size: 0.95em;
+}
+ 
+nav a:hover {
+  text-decoration: underline;
+}
+ 
+.apercu {
+  margin-bottom: 40px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #eee;
+}
+ 
+.apercu h2 {
+  margin-bottom: 5px;
+}
+ 
+.apercu h2 a {
+  text-decoration: none;
+  color: #222;
+}
+ 
+.date {
+  font-size: 0.85em;
+  color: #999;
+  margin-top: 0;
+}
+ 
+.lire-plus {
+  font-size: 0.9em;
+  color: #555;
+  text-decoration: none;
+}
+ 
+footer {
+  text-align: center;
+  font-size: 0.85em;
+  color: #999;
+  margin-top: 60px;
+}
